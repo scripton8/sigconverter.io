@@ -527,11 +527,11 @@ wheels = [
 
 [[package]]
 name = "platformdirs"
-version = "4.15.1"
+version = "4.16.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/a2/2d/ee27732f2e2f29a14cbeaebfb5ffd4cd35e1d4336116dfc868c66b8868e6/platformdirs-4.15.1.tar.gz", hash = "sha256:37a065fca59e22cfaa8774a1782e1583323c7675f6c2561f69a015d6669f6251", size = 90190, upload-time = "2026-12-15T00:35:16.39Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b8/8d/c3b0840a40572d99481fdec63432d5c628be59b9757f1c94252c6196a8b6/platformdirs-4.16.0.tar.gz", hash = "sha256:95b650a05a7ff99a7b1dc618e19ae3fd4711431d0bd42fef3ece7d4014b6a2ef", size = 90767, upload-time = "2026-12-18T00:04:30.806Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/7f/ce/807b8c140698bef8dcd0d878ac05772db37971ba7c31f735aaba62632987/platformdirs-4.15.1-py3-none-any.whl", hash = "sha256:0240841bd188c9faa801d410c660650f3996f9e88c630ac94a3e7d9649f0b630", size = 95574, upload-time = "2026-12-15T00:35:14.959Z" },
+    { url = "https://files.pythonhosted.org/packages/f3/6a/0fa5bfa0587d7d9285b6d07bfbd1b27bd73cfd934119bd58998e77550c4d/platformdirs-4.16.0-py3-none-any.whl", hash = "sha256:b1e850499b77dd0c1d949a34c72f54efa964c59e66eb94bcc9ea05ceeb33dc18", size = 95660, upload-time = "2026-12-18T00:04:29.487Z" },
 ]
 
 [[package]]
@@ -652,14 +652,14 @@ wheels = [
 
 [[package]]
 name = "pysigma-backend-libsigma"
-version = "0.4.0"
+version = "0.5.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pysigma" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b9/db/bd77613b130b23fa32c11c60f1d693c2b2d13125095fb2ec442e5bbed17e/pysigma_backend_libsigma-0.4.0.tar.gz", hash = "sha256:fa7c0854ae2befe558def6d4e53d662eeb7a4f147b689084604d7336224c9afe", size = 58342, upload-time = "2026-12-16T09:05:41.3Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/49/30/b0071250257ffa0d3bdd9cd23cdb72567382dc46083cf6b88d7b02aa8a3c/pysigma_backend_libsigma-0.5.0.tar.gz", hash = "sha256:bdeec9b18da7e8776b1916f5bc9724f29fbf52f116657181ffdf2ef86384b312", size = 59965, upload-time = "2026-12-18T16:47:59.005Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6a/cb/b55b5f2b6fbeb8e57a21ab5fee3769975e6a8826c3cde2b27aed796b8751/pysigma_backend_libsigma-0.4.0-py3-none-any.whl", hash = "sha256:6f062c85ddfe0b34114ba1bb2325774787d32659ace97d88af4d7316410113ad", size = 58738, upload-time = "2026-12-16T09:05:40.153Z" },
+    { url = "https://files.pythonhosted.org/packages/51/52/513618c66f7cba5ebd6fff4db802b74969d149f389de8c0397c013ac8b41/pysigma_backend_libsigma-0.5.0-py3-none-any.whl", hash = "sha256:b10f19e86c0be8985619d1bcef6da3a409629b58b4e3bfcb3cca418d93a5913b", size = 59655, upload-time = "2026-12-18T16:47:57.728Z" },
 ]
 
 [[package]]
@@ -1038,7 +1038,7 @@ requires-dist = [
     { name = "pysigma-backend-elasticsearch", specifier = "==2.1.1" },
     { name = "pysigma-backend-golangexpr", specifier = "==1.0.0" },
     { name = "pysigma-backend-kusto", specifier = "==1.0.1" },
-    { name = "pysigma-backend-libsigma", specifier = "==0.4.0" },
+    { name = "pysigma-backend-libsigma", specifier = "==0.5.0" },
     { name = "pysigma-backend-logpoint", specifier = "==1.0.2" },
     { name = "pysigma-backend-loki", specifier = "==0.15.1" },
     { name = "pysigma-backend-netwitness", specifier = "==0.3.0" },
@@ -1079,11 +1079,11 @@ wheels = [
 
 [[package]]
 name = "types-pyyaml"
-version = "6.0.12.20261216"
+version = "6.0.12.20261220"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/75/37/06ef2c0a5905260e1017d0190f65305117768eaa5fab9d4f22ede24d329f/types_pyyaml-6.0.12.20261216.tar.gz", hash = "sha256:9dc2c77adbb9268dbb62426a930665ac390cddc3d9934eb4a6a36598beb845e6", size = 19228, upload-time = "2026-12-16T12:56:43.757Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a8/15/2448ba21f33c8a1b1eef7fdc2626dee3064bf46c0d285def28b110db4b8e/types_pyyaml-6.0.12.20261220.tar.gz", hash = "sha256:3b04312cb013424b07765f8ab386cd26b5e2b7f22026afe2ea74e3992726067e", size = 19436, upload-time = "2026-12-20T07:17:30.204Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f2/07/38cc5b80b8c259de456f1fef37ecd641a7d8daa5405b7b3699ed3f796eb7/types_pyyaml-6.0.12.20261216-py3-none-any.whl", hash = "sha256:722ce6fa4aa260a83686b8071a4d9e1c89706ce90da1a181eaa2b06ae39fa0e3", size = 21339, upload-time = "2026-12-16T12:56:42.773Z" },
+    { url = "https://files.pythonhosted.org/packages/36/78/3c3a46c49bddee9391e86f327088e5a052f188d47f92b5e1b91a7f82ab3f/types_pyyaml-6.0.12.20261220-py3-none-any.whl", hash = "sha256:d64bf06d1c034cfbf3c9abebefdb3df3432511e21703a2225322b1d7f973feee", size = 21498, upload-time = "2026-12-20T07:17:29.359Z" },
 ]
 
 [[package]]
